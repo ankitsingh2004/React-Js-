@@ -1,0 +1,28 @@
+#root {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0;
+  text-align: center;
+}
+
+.ql-editor {
+  min-height: 200px;
+  background: white;
+  color: black;
+}
+
+.ql-toolbar.ql-snow {
+  background: #f3f4f6;
+  border-radius: 4px 4px 0 0;
+}
+
+.ql-container.ql-snow {
+  border-radius: 0 0 4px 4px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .flex-wrap > div {
+    width: 100% !important;
+  }
+}
